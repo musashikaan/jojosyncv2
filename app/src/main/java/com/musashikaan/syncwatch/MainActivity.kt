@@ -37,7 +37,7 @@ class MainActivity : AppCompatActivity() {
     companion object {
 
         // Yayindan once kendi sunucu adresini buraya yazarsan kullanicilar bu alani doldurmak zorunda kalmaz
-        const val DEFAULT_SERVER = ""
+      const val DEFAULT_SERVER = "wss://jojo-sync.onrender.com"
     }
 
     private val themes = listOf("#E50914", "#FF4D6D", "#9B5DE5", "#F4B400") // kirmizi, pembe, mor, altin
